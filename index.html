@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOUNTLOGY TV mounting, Toronto & GTA</title>
+<meta name="claude:search" content="A multi-page website for MOUNTLOGY, a TV wall mounting and installation service in Toronto and the GTA. Visitors browse services, areas and advice, estimate a price and prepare a booking message.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9edf0;--card:#fff;--ink:#14213d;--mute:#4d5a73;--line:#c6ced8;--accent:#ffd23f;--screen:#0d1528;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101828;--card:#1a2438;--ink:#eef2f8;--mute:#aab5ca;--line:#35425c;--screen:#05080f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101828;--card:#1a2438;--ink:#eef2f8;--mute:#aab5ca;--line:#35425c;--screen:#05080f;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,4rem);max-width:16ch}h2{font-size:1.7rem;margin-top:2em}h3{font-size:1.2rem}
+a{color:inherit}header,main,footer{max-width:1060px;margin:auto;padding:16px 20px}
+header{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.logo{font:800 1.4rem 'Bricolage Grotesque',sans-serif;text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#14213d;font:600 1rem Figtree,sans-serif;padding:11px 20px;border:0;border-radius:4px;text-decoration:none;cursor:pointer;margin:4px 8px 4px 0}
+.ghost{background:none;color:var(--ink);border:2px solid var(--ink)}
+.list{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.list li{border-bottom:1px solid var(--line)}.list a,.list div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;text-decoration:none}.list a:hover b{text-decoration:underline}
+.list span{color:var(--mute);text-align:right}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px}
+.calc{background:var(--card);border-radius:8px;padding:20px;margin-top:20px}
+.wall{height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);border-bottom:10px solid var(--line)}
+.tv{background:var(--screen);border:4px solid #000;aspect-ratio:16/9;width:50%;max-width:390px;transition:width .3s}
+.level{width:70px;height:12px;border:2px solid var(--ink);border-radius:8px;margin-top:14px;position:relative}.level:after{content:"";position:absolute;left:27px;top:0;width:12px;height:8px;border-radius:4px;background:#7bbf3a}
+label{display:block;font-weight:600;margin:10px 0}select,input[type=text],input[type=email]{display:block;width:100%;padding:10px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px}
+.check{font-weight:400;margin:4px 0}output{display:block;font:800 2.6rem 'Bricolage Grotesque',sans-serif}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
+footer{border-top:2px solid var(--ink);margin-top:48px;color:var(--mute)}
+:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.tv{transition:none}}
+body{background:linear-gradient(160deg,color-mix(in srgb,#7c3aed 14%,var(--bg)),var(--bg) 40%,color-mix(in srgb,#0d9488 16%,var(--bg))) fixed var(--bg)}
+header{background:linear-gradient(100deg,#4c1d95,#be185d);color:#fff;border-radius:16px;margin-top:10px;width:calc(100% - 20px);max-width:1040px}
+nav a[aria-current]{border-color:#ffd23f}
+#app>h1{background:linear-gradient(120deg,#1d4ed8,#6d28d9 50%,#be185d);color:#fff;border-radius:20px;padding:36px 26px;max-width:none}
+h2{color:color-mix(in srgb,#7c3aed 65%,var(--ink))}
+.btn{border-radius:30px;background:linear-gradient(90deg,#ffd23f,#ff9f43);box-shadow:0 4px 0 #b4530955}
+.ghost{background:var(--card);box-shadow:none;border-color:#7c3aed}
+.list{border:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.list li{border:0;border-radius:16px;background:#6d28d9;color:#fff}
+.list li:nth-child(5n+2){background:#be185d}.list li:nth-child(5n+3){background:#0f766e}.list li:nth-child(5n+4){background:#c2410c}.list li:nth-child(5n){background:#1d4ed8}
+.list a{padding:24px 20px;height:100%}.list span{color:#fff}
+.calc{border:3px solid #7c3aed;border-radius:20px}
+.wall{background:linear-gradient(135deg,#fbcfe8,#bfdbfe 55%,#99f6e4);border-bottom-color:#a16207;border-radius:12px 12px 0 0}
+.tv{background:linear-gradient(135deg,#1e1b4b,#7c3aed 45%,#f43f5e 75%,#fbbf24)}
+.level{border-color:#14213d}
+output{color:color-mix(in srgb,#be185d 70%,var(--ink))}
+details{background:var(--card);border:0;border-left:6px solid #0d9488;border-radius:8px;padding:12px 16px;margin:10px 0}
+footer{background:#1e1b4b;color:#fff;border:0;border-radius:16px 16px 0 0}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#home">MOUNTLOGY</a><nav id="nav"></nav><a class="btn" href="#book">Book now</a></header>
+<main id="app"></main>
+<footer><h2 style="color:#fff;margin-top:8px">Book your installation</h2><p>Check your estimate online and send a request. Same-day visits are often possible.</p><p><a class="btn" href="#book">See my price and book</a></p><p>TV mounting and smart home installation in Toronto and the GTA.</p><div class="cols"><div><h3>Services</h3><p><a href="#service-tv">TV mounting</a><br><a href="#service-fireplace">Fireplace TV mounting</a><br><a href="#service-wires">Hide TV wires</a><br><a href="#service-smart">Smart devices</a><br><a href="#service-commercial">Commercial</a></p></div><div><h3>Areas</h3><p><a href="#area-toronto">Toronto</a><br><a href="#area-mississauga">Mississauga</a><br><a href="#area-brampton">Brampton</a><br><a href="#area-vaughan">Vaughan</a><br><a href="#areas">All areas</a></p></div><div><h3>Contact</h3><p><a href="mailto:mountlogy@protonmail.com">mountlogy@protonmail.com</a><br>7 days, 7am–9pm<br><a href="#book">Book online</a></p></div></div><p>© 2026 MOUNTLOGY · All Rights Reserved</p></footer>
+<script>
+const S={
+tv:['TV wall mounting','From $60','Your TV, level and secure, on a fixed, tilting or full-motion bracket.',['TVs from 24″ to over 80″','Bring your own mount or choose one of ours','Work area cleaned before we leave']],
+fireplace:['Fireplace TV mounting','From $60','A TV above the mantel, planned around heat and viewing height.',['Heat and height checked before drilling','Pull-down mantel mounts lower the screen to eye level','Stone and tile carry a wall surcharge']],
+wires:['Hide TV wires','From $50','A clean wall with no cables hanging below the screen.',['In-wall concealment for $50','Paintable raceway for $65, useful on concrete']],
+smart:['Smart devices','From $79.50','Doorbells, thermostats and more, installed and paired with your phone.',['Installation and app setup','A quick walkthrough before we go']],
+commercial:['Commercial and multi-TV','Ask for a quote','Screens for offices, restaurants, gyms and shops.',['Several TVs planned in one visit','Tell us the screen sizes, wall types and preferred hours']]};
+const C={toronto:['Toronto','Condos and older houses often mean concrete or plaster walls.'],mississauga:['Mississauga','From City Centre condos to family homes in Meadowvale and Erin Mills.'],brampton:['Brampton','Family rooms, basements and fireplace walls are all welcome.'],vaughan:['Vaughan','Large screens, stone fireplaces and new builds.'],oakville:['Oakville','Living room, bedroom and basement installations.'],etobicoke:['Etobicoke','Lakeshore condos and family homes.']};
+const A={height:['How high should a TV go?','For relaxed viewing, put the centre of the screen near your seated eye level, often about 42 inches from the floor. If it has to sit higher, a tilting mount helps.'],mounts:['Fixed, tilting or full-motion?','Fixed ($40) sits closest to the wall. Tilting ($60) cuts glare on higher screens. Full-motion (starting at $90) swivels toward the couch or kitchen.'],prep:['Getting ready for your visit','Clear the space below the wall, keep the TV, remote and cables nearby, and have someone 18 or older at home. In a condo, check the building’s rules first.']};
+const F=[['Can you come today?','Often. Same-day visits usually need about 4 to 5 hours’ notice.'],['When do I pay?','After the job, by credit card, e-transfer or cash. No card is needed to book.'],['Do I need to buy a mount?','No. We can bring one, and mounts we supply have a 1-year warranty.'],['Which walls can you use?','Drywall, plaster, concrete, brick, tile and stone.']];
+const rows=(a)=>'<ul class="list">'+a.map(([h,t,p])=>`<li><a href="#${h}"><b>${t}</b><span>${p}</span></a></li>`).join('')+'</ul>';
+const services=()=>rows(Object.entries(S).map(([k,v])=>['service-'+k,v[0],v[1]]));
+const areas=()=>rows(Object.entries(C).map(([k,v])=>['area-'+k,v[0],'TV mounting']));
+const faq=()=>'<h2>Common questions</h2>'+F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+const opt=(n,a)=>`<label>${n}<select name="${n}">${a.map(([t,v,s])=>`<option value="${v}"${s?' selected':''}>${t}${v?' ($'+v+')':''}</option>`).join('')}</select></label>`;
+const calc=(book)=>`<form class="calc" id="calc"><div class="wall"><div class="tv" id="tv"></div><div class="level"></div></div><div class="cols"><div>${opt('TV size',[['Up to 31″',60],['32″ to 60″',75,1],['61″ to 79″',85],['80″ and up',120]])}${opt('Mount',[['I have my own',0],['Fixed',40],['Tilting',60],['Full-motion, starting price',90],['Pull-down mantel',199.99]])}${opt('Wall',[['Drywall',0],['Plaster or apartment',10],['Concrete or brick',20],['Tile',30],['Stone',35]])}${opt('Devices behind TV',[['None',0],['1 device',25],['2 devices',50],['3 devices',75],['4 devices',100]])}</div><div>${[['Hide wires in wall',50],['Paintable raceway',65],['Soundbar installation',50],['Soundbar mount',50],['Wall shelf',35],['Surround sound, up to 3 speakers',105],['Take down current TV',45]].map(([t,v])=>`<label class="check"><input type="checkbox" value="${v}" data-n="${t}"> ${t} ($${v})</label>`).join('')}<output id="total"></output><div id="tax"></div>${book?`<input type="hidden" name="Extras"><input type="hidden" name="Estimate"><label>Your name<input type="text" name="name" required></label><label>Your email<input type="email" name="email" required></label><label>City and preferred time<input type="text" name="City and time" required></label><button class="btn" type="submit">Email my booking</button><p>This opens your email app with the booking filled in. Press send there. Your booking is confirmed once we reply. No email app? Write to mountlogy@protonmail.com.</p>`:'<a class="btn" href="#book">Book this setup</a>'}</div></div></form>`;
+const call='<p><a class="btn" href="#book">See my price</a><a class="btn ghost" href="#contact">Contact us</a></p>';
+const box='background:var(--card);border-radius:16px;padding:16px;border-top:6px solid #7c3aed';
+const tbl=(t,a)=>`<div style="${box}"><h3>${t}</h3><table style="width:100%">${a.map(([n,p])=>`<tr><td>${n}</td><td align="right"><b>${p}</b></td></tr>`).join('')}</table></div>`;
+const priceList=()=>'<h2>Full price list</h2><p>Add 13% HST to each amount.</p><div class="cols">'+tbl('Installation by TV size',[['Up to 31″','$60'],['32″ to 60″','$75'],['61″ to 79″','$85'],['80″ and up','$120']])+tbl('Our mounts',[['Your own mount','$0'],['Fixed','$40'],['Tilting','$60'],['Full-motion','from $90'],['Pull-down mantel','$199.99']])+tbl('Wall surface',[['Drywall','$0'],['Plaster or apartment','+$10'],['Concrete or brick','+$20'],['Tile','+$30'],['Stone','+$35']])+tbl('Add-ons',[['Wires inside the wall','$50'],['Paintable raceway','$65'],['Soundbar installation','$50'],['Soundbar mount','$50'],['Wall shelf','$35'],['Surround, up to 3 speakers','$105'],['Take down current TV','$45'],['Device behind TV, each','$25']])+'</div>';
+function page(r){
+ if(r==='services')return '<h1>Services</h1>'+services()+'<h2>Why choose MOUNTLOGY</h2><ul><li>Know your estimate up front, with no card required to book.</li><li>Settle up once the job is done: credit card, e-transfer or cash.</li><li>Open daily, 7am to 9pm. For a same-day visit, give us about 4–5 hours’ notice.</li></ul><h2>Soundbars, surround sound and shelves</h2><p>Choose these extras when you book your TV. Prices are before HST.</p><table style="width:100%;max-width:560px;background:var(--card);border-radius:12px;padding:12px;border-collapse:separate"><tr><th align="left">Option</th><th align="right">Price</th></tr>'+[['Soundbar installation','$50'],['Soundbar mount','$50'],['Wall shelf','$35'],['Surround sound, up to 3 speakers','$105'],['Take down current TV','$45'],['Device behind TV (each)','$25']].map(([n,p])=>`<tr><td>${n}</td><td align="right">${p}</td></tr>`).join('')+'</table>'+call;
+ if(r.startsWith('service-')&&S[r.slice(8)]){const [t,p,d,l]=S[r.slice(8)];return `<h1>${t}</h1><p>${d}</p><h3>${p}${p[0]==='F'?' plus 13% HST':''}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${call}${faq()}`}
+ if(r==='areas')return '<h1>Where we work</h1><h2>Our main service areas</h2><p>Choose your city to see what we offer there, the kind of homes we visit and answers to common questions.</p>'+areas();
+ if(r.startsWith('area-')&&C[r.slice(5)]){const [n,d]=C[r.slice(5)];return `<h1>TV mounting in ${n}</h1><p>${d}</p>${call}<h2>Services in ${n}</h2>${services()}${faq()}`}
+ if(r==='advice')return '<h1>Advice</h1>'+rows(Object.entries(A).map(([k,v])=>['advice-'+k,v[0],'Read']));
+ if(r.startsWith('advice-')&&A[r.slice(7)]){const [t,d]=A[r.slice(7)];return `<h1>${t}</h1><p style="max-width:65ch">${d}</p>${call}`}
+ if(r==='about')return '<h1>A clean TV wall, without the hassle</h1><p style="max-width:65ch">MOUNTLOGY installs TVs and smart devices across Toronto and the GTA. You see prices up front and pay once the work is done.</p>'+rows([['book','Hours','Every day, 7am to 9pm']])+call;
+ if(r==='contact')return '<h1>Talk to us</h1>'+'<p><a class="btn ghost" href="mailto:mountlogy@protonmail.com">Email: mountlogy@protonmail.com</a></p>';
+ if(r==='book')return '<h1>Price and book</h1><p>Choose your setup, then send it to us.</p>'+calc(true);
+ if(r==='prices')return '<h1>Prices</h1><p>All prices are before 13% HST.</p>'+calc()+priceList();
+ return `<h1>Your TV on the wall today</h1><p>Same-day mounting across Toronto and the GTA. We can bring the mount, hide the wires and clean up. You pay when it’s working.</p>${calc()}${priceList()}<h2>What we do</h2>${services()}<h2>How it works</h2><ol><li>Pick your TV size, mount and wall.</li><li>Request a two-hour arrival window.</li><li>We mount it, then you pay.</li></ol>${faq()}`;
+}
+const money=c=>'$'+(c/100).toFixed(2);
+function update(){
+ const f=document.getElementById('calc');if(!f)return;
+ const sel=[...f.querySelectorAll('select')],ex=[...f.querySelectorAll(':checked[type=checkbox]')];
+ const sum=[...sel,...ex].reduce((a,e)=>a+Math.round(e.value*100),0);
+ total.textContent=money(sum);tax.textContent='plus HST, '+money(Math.round(sum*1.13+1e-6))+' total';
+ tv.style.width=[30,48,62,78][sel[0].selectedIndex]+'%';
+ if(f.Estimate){f.Extras.value=ex.map(e=>e.dataset.n).join(', ')||'none';f.Estimate.value=money(sum)+' plus HST';}
+}
+function show(){
+ const r=location.hash.slice(1)||'home';
+ app.innerHTML=page(r);
+ nav.innerHTML=['services','prices','areas','advice','about','contact'].map(k=>`<a href="#${k}"${r.startsWith(k.replace(/s$/,''))?' aria-current="page"':''}>${k[0].toUpperCase()+k.slice(1)}</a>`).join('');
+ update();scrollTo(0,0);
+}
+app.addEventListener('input',update);
+app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.Estimate)return;
+ const lines=[...f.querySelectorAll('select')].map(x=>x.name+': '+x.selectedOptions[0].text);
+ lines.push('Extras: '+f.Extras.value,'Estimate: '+f.Estimate.value,'Name: '+f.elements.name.value,'Email: '+f.email.value,'City and time: '+f.elements['City and time'].value);
+ location.href='mailto:mountlogy@protonmail.com?subject=Booking%20request&body='+encodeURIComponent(lines.join('\n'))});
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
